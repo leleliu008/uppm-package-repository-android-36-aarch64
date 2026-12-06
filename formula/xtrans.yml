@@ -1,5 +1,5 @@
 summary: X.Org Network Transport layer shared code
 webpage: https://xorg.freedesktop.org/
 version: 1.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/xtrans-1.6.0-android-aarch64.release.tar.xz
-bin-sha: f2838c6c394991cd59d68a0bf2477cc092f883f7d5c7ac998158223f8135b7a1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.2/xtrans-1.6.0-android-aarch64.release.tar.xz
+bin-sha: 42b03aa42c4fd5c0b69b59c38855b66ef0dd753c7cfe6d1579282466a7d75f5b

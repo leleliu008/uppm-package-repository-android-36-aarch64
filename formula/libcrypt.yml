@@ -1,5 +1,5 @@
 summary: crypt(3) implementation
 webpage: http://michael.dipperstein.com/crypt
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libcrypt-1-android-36-arm64-v8a.release.tar.xz
-bin-sha: 5888bfe60d8c4e04e700173099476db98c75913a74805468fd1a0dc3ae068e07
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libcrypt-1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9013a8b9b0cd5c5f77925c9f08178d4b5282c03c0debefb2bb0ded10354f26f4

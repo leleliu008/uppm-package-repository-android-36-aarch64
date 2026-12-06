@@ -1,0 +1,5 @@
+summary: Yet another cross-platform graphical process/system monitor
+webpage: https://clementtsang.github.io/bottom/
+version: 0.15.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/bottom-0.15.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9f006117d4618415524e6e24dab3b5a786fdbb4cb089949eee11decea8efaef1

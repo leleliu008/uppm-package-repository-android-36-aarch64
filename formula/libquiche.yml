@@ -1,5 +1,5 @@
 summary: Savoury implementation of the QUIC transport protocol and HTTP/3
 webpage: https://github.com/cloudflare/quiche
 version: 0.30.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libquiche-0.30.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: f86176fef55d9fe5a4ca30be30da3e90646429c61a68b6ce149d0c5a191a6e49
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libquiche-0.30.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: d9b9b7d1d09e56b4c114ea4109ca1aaff1c1ceac0bf494717f244b852661e865

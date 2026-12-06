@@ -1,5 +1,5 @@
 summary: Netlink Library based Linux kernel interfaces
 webpage: https://github.com/thom311/libnl
 version: 3.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libnl-3.12.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: 5d06879a41656b28352f6986d8362d4dc2f8a1bbd7db7b70b8165ebe5a0ad717
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libnl-3.12.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: cdb838101e5a561c4e5794382e1cfa0c3e4a37134de3ecaac392f2a7a574738d

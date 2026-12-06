@@ -1,5 +1,5 @@
 summary: A modern, open source, high-performance remote procedure call (RPC) framework
 webpage: https://grpc.io/
 version: 1.85.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/grpc-1.85.4-android-36-arm64-v8a.release.tar.xz
-bin-sha: b92ba4ede7eb97b9cce704fb20e5459133bcc05582da3601107b9d024fb4a578
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/grpc-1.85.4-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9e9d988e971b7d806743af4125e70a847630857dbc4d054a051aefbe57df62f3

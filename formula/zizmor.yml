@@ -1,5 +1,5 @@
 summary: Find security issues in GitHub Actions setups
 webpage: https://docs.zizmor.sh/
 version: 1.33.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.2/zizmor-1.33.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: b7113912004b99b5dd63b7c615860de7231c8e965941e64da2a9f597da049d9f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.2/zizmor-1.33.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 17c0f84e99f73fb97678e02a6b3e56870ef664af34ad1604fa7329436d9f1271

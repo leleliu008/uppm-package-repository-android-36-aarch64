@@ -1,5 +1,5 @@
 summary: A small build system with a focus on speed
 webpage: https://ninja-build.org/
 version: 1.13.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/ninja-1.13.2-android-36-arm64-v8a.release.tar.xz
-bin-sha: 36237dd8557cb0ce1dfca3960cf87560faf220415bb01ee7b647e0bacd455df3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/ninja-1.13.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: c3d29aa6b4337cd93ae7c9a474eb21df0a6a149049bda4fac5b517e5bcec9554

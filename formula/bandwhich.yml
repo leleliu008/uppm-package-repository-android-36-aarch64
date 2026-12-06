@@ -1,5 +1,5 @@
 summary: Terminal bandwidth utilization tool
 webpage: https://github.com/imsnif/bandwhich
 version: 0.23.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/bandwhich-0.23.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: c25bbd942d39080f29bb7409100fe28ff9166bc5ec83f6c76d1eab6ebd063e2c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/bandwhich-0.23.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 3d0cfc13e0a4f6ffa8ff978c37cf315e7de8d7ab4ab3160d17ad94c3969931b0

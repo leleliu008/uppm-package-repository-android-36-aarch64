@@ -1,5 +1,5 @@
 summary: Color management solution geared towards motion picture production
 webpage: https://opencolorio.org/
 version: 2.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libopencolorio-2.6.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: 9a730b74308119c03f28d57082c29e12da75cc8095260cdafeca428a1f07918d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libopencolorio-2.6.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: c603bbc21744339f633a3d3a1fb40f357c6fb134ddc0de36cefa385dcc1b3432

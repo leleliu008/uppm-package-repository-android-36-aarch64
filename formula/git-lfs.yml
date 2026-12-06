@@ -1,5 +1,5 @@
 summary: A git extension for versioning large files
 webpage: https://github.com/git-lfs/git-lfs
 version: 3.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/git-lfs-3.8.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: 4aa22fa0e9828dd436be5fd80f41a1f489a6efda7b4d08fa127424373c2fdd8d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/git-lfs-3.8.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 8414ab1b28caeed89fa400f97d27c5c16e891463f799cc89705a2c0bc0ee4e83

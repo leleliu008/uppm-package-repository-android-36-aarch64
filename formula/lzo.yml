@@ -1,5 +1,5 @@
 summary: Real-time data compression library
 webpage: https://www.oberhumer.com/opensource/lzo
 version: 2.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/lzo-2.10-android-36-arm64-v8a.release.tar.xz
-bin-sha: c0bad6cc1449d3cbaade00ff9b39b1e3be30259877f39eb645c10bb506117a83
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/lzo-2.10-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9843d99ff73ac3aa49b6007c168f10bae8198fcee6300b2e73a8c5c13b9c57da

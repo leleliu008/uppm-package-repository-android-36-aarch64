@@ -1,5 +1,5 @@
 summary: Lynx-like WWW browser that supports tables, menus, etc
 webpage: https://links.twibright.com/
 version: 2.30
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/links-2.30-android-36-arm64-v8a.release.tar.xz
-bin-sha: 0647588ff2ba01b19da8fdeb637548966788f082aecc468c08a899b8de85d297
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/links-2.30-android-36-arm64-v8a.release.tar.xz
+bin-sha: 4373f266d3a70537e796e4509fd7a8ac39ebd4ac95365d4f3eb981f98127539f

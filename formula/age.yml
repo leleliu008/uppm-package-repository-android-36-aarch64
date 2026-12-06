@@ -1,5 +1,5 @@
 summary: A simple, modern and secure encryption tool with small explicit keys, no config options, and UNIX-style composability
 webpage: https://filippo.io/age
-version: 1.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/age-1.3.2-android-36-arm64-v8a.release.tar.xz
-bin-sha: 9487cb2fc01a4cab6fec0d7e3ab89419cf9e99d6a496d188da2ba0351ef8bcd2
+version: 1.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/age-1.4.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: f5a221affa60eb86388895a068e75a603dedfb14db0209929fabc59aa4b16cd2

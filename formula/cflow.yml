@@ -1,5 +1,5 @@
 summary: A command-line tool to generate call graphs from C code
 webpage: https://www.gnu.org/software/cflow
 version: 1.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/cflow-1.8-android-36-arm64-v8a.release.tar.xz
-bin-sha: 38988b346f78045a033890935e25fbb083dfaba807befc1999205a5656ca1b95
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/cflow-1.8-android-36-arm64-v8a.release.tar.xz
+bin-sha: 034c835a66d027dccb34217810ca2e72f2630762b3a30f5e443c633285c0d74b

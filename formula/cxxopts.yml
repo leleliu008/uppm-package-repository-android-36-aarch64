@@ -1,5 +1,5 @@
 summary: A lightweight C++ command-line option parser
 webpage: https://github.com/jarro2783/cxxopts
 version: 3.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/cxxopts-3.3.1-android-aarch64.release.tar.xz
-bin-sha: 365bba9884a44c12d4febb6dde3930eb33e05c739d8f3d286bb05303da697e2b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/cxxopts-3.3.1-android-aarch64.release.tar.xz
+bin-sha: 813342f08a519124aa67f50780849e8fcf2805400ef98218309260ffcdc65d05

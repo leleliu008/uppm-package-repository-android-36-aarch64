@@ -1,5 +1,5 @@
 summary: Implementation of iCalendar protocols and data formats
 webpage: https://libical.github.io/libical
 version: 4.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libical-4.0.8-android-36-arm64-v8a.release.tar.xz
-bin-sha: 8a421ca9ae7cfb449bdf9e29a45d832e65cf4a2cbab1c83e05258de3b9a0e11c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libical-4.0.8-android-36-arm64-v8a.release.tar.xz
+bin-sha: cb4ff0d3a8bdc8b7ba1159fb4a03875ae506da0a047c4a579fc1867402da0873

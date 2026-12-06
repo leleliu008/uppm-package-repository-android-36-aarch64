@@ -1,5 +1,5 @@
 summary: CLI for managing and maintaining data graphs with Apollo Studio
 webpage: https://www.apollographql.com/docs/rover/
 version: 1.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/rover-1.1.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: 1aed60ce4692324764b4ff9d2f667beecd1cd42a5db85fc59a8a655dd5bf25ab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/rover-1.1.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 6c4e0fc5c019b3d0ad9c5d0834068d765edfa1a0bf9a9e12a13a298d19a0ca28

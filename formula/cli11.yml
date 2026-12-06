@@ -1,5 +1,5 @@
 summary: Simple and intuitive command-line parser for C++11
 webpage: https://cliutils.github.io/CLI11/book/
 version: 2.7.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/cli11-2.7.2-android-aarch64.release.tar.xz
-bin-sha: f8dc7bc426311e3988545110c03982cc759ec0872da394f968c9ba77fefec9c3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/cli11-2.7.2-android-aarch64.release.tar.xz
+bin-sha: 2f0581e25c99a12b143089e49a4b211f8642eee37141b3a30bd5c46b6b44d988

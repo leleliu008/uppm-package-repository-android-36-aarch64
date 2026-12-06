@@ -1,5 +1,5 @@
 summary: An open-source universal messaging library
 webpage: https://zeromq.org/
 version: 4.3.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libzmq-4.3.5-android-36-arm64-v8a.release.tar.xz
-bin-sha: 912cd601dfa46856b10e0cd25f9c56787568051ba99dec62b635ff93b89445c5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libzmq-4.3.5-android-36-arm64-v8a.release.tar.xz
+bin-sha: b1e99594d4f3a2b0aabfd83ddb13e59c5b52bfc8f865b5d805dfd64a9111bb38

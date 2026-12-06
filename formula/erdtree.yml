@@ -1,5 +1,5 @@
 summary: Multi-threaded file-tree visualizer and disk usage analyzer
 webpage: https://github.com/solidiquis/erdtree
 version: 3.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/erdtree-3.1.2-android-36-arm64-v8a.release.tar.xz
-bin-sha: e41845375a28dba5ebe1e73c2ad53c484f47f389efd2076e6cc2e256b2ef0f58
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/erdtree-3.1.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: 6cc5059d3314c1ba784b4845ea74a6168b1d32a39f8600ced3e066ed2b725c78

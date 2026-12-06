@@ -1,5 +1,5 @@
 summary: The fastest and safest AV1 video encoder
 webpage: https://github.com/xiph/rav1e
 version: 0.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/librav1e-0.8.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: 84a0e6a11c82e6754936e3d294a5d28c20d9733cf3b6e1af48c3d6fabb60f103
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/librav1e-0.8.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 2aa06013c0930f92085dce2f4dac65011383cc13d88302eef1c8c15fd7d9cda2

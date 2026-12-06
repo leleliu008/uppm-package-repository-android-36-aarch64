@@ -1,5 +1,5 @@
 summary: A fast and config-free text editor and IDE limited by VT100
 webpage: https://roboticoverlords.org/orbiton/
 version: 2.75.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/orbiton-2.75.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: a061cfcc6defc1e1817f5f30936286915f936f504a0aba00d0c9f8c50175b7b6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/orbiton-2.75.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9179f5c77692daa68a5be8fcc27349cd5ea4f8dc85e183cf56ef2d04e4854294

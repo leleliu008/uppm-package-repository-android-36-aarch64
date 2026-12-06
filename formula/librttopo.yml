@@ -1,5 +1,5 @@
 summary: RT Topology Library
 webpage: https://deb.debian.org/
 version: 1.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/librttopo-1.1.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: c08e04487881a9b594b03f297cee0e038e9a6e8c094afabb8e110becea436d1f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/librttopo-1.1.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9ab946f9fcbe6f20a547a1050b6e6d2833337d4a37fdc5540b19ba3d11b06307

@@ -1,5 +1,5 @@
 summary: A Fast and Reliable ARQ Protocol
 webpage: https://github.com/skywind3000/kcp
 version: 2.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libkcp-2.1.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: bf892e0d1f00a7b2cf06977985d2fd72d35d85f6cfec1769b40bc0309985f693
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libkcp-2.1.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: dc64b3449825dc5930e5c0a2547f59b6cf1dbb79ef487fe4a1643ed94272bab6

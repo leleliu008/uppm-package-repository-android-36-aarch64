@@ -1,5 +1,5 @@
 summary: A simple file manager written in bash
 webpage: https://github.com/dylanaraps/fff
 version: 2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/fff-2.2-android-aarch64.release.tar.xz
-bin-sha: 6543c6758215e8202786bee2609b71b9b85bba7e1eadee5628f1b4247eb63224
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/fff-2.2-android-aarch64.release.tar.xz
+bin-sha: f93b481d2b4834cdef2ed28b8813cb777a907ebd501d60b5e78213d750f88411

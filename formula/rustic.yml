@@ -1,0 +1,5 @@
+summary: A backup tool that provides fast, encrypted, deduplicated backups
+webpage: https://github.com/rustic-rs/rustic
+version: 0.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/rustic-0.12.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: c6c4ae4183c8ec48a756e37c092642b415028108201ba7f01b781392b1291ad4

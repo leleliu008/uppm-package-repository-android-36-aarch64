@@ -1,5 +1,5 @@
 summary: C library for the arithmetic of high precision complex numbers
 webpage: http://www.multiprecision.org/
 version: 1.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libmpc-1.4.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: ab5635e9b0642f49bc8f2a1951b23a6b84b3ec529919ebb548224a24916d77c3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libmpc-1.4.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 4e2bdf4731e44965fbd46052c85b79fb7a7a5bcbc2ce48e7a824d2600ff0686b

@@ -1,5 +1,5 @@
 summary: An open source implementation of the H.265 video codec
 webpage: https://github.com/strukturag/libde265
 version: 1.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.11.26.1/libde265-1.1.3-android-36-arm64-v8a.release.tar.xz
-bin-sha: c0265f5fd6b28657daabf424dbe4ed247229a72e18587c0930945a414c90c904
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.06.1/libde265-1.1.3-android-36-arm64-v8a.release.tar.xz
+bin-sha: a4fc6fe7634b7cbc5e978517d4af80b87bcbfbe2cff89753651264be19fc71b8
