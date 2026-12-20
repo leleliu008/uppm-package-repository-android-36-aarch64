@@ -1,0 +1,5 @@
+summary: Nanomsg-next-generation -- light-weight brokerless messaging
+webpage: https://nng.nanomsg.org
+version: 2.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libnng-2.1.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: f214e7656d27d3eab1770858bfd6634422686b283f224a3e6fd76fa2d6d52c56

@@ -1,0 +1,5 @@
+summary: A high-performance, high-quality MPEG-4 video library
+webpage: https://www.xvid.com
+version: 1.3.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libxvid-1.3.7-android-36-arm64-v8a.release.tar.xz
+bin-sha: e74e45ada5cfdf0de66f27ed4bb322436a93af8d1e5d2ca82f6d66b2e4e2c2aa

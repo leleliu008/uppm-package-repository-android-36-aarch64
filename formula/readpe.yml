@@ -1,0 +1,5 @@
+summary: A command-line tool to analyze Portable Executables
+webpage: https://github.com/mentebinaria/readpe
+version: 0.85.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/readpe-0.85.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 4523c23f18cf2d81429f17812b6247c15cdc9e35c5ace3478f94fe6dfc8a5e45

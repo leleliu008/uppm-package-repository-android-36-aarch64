@@ -1,0 +1,5 @@
+summary: A simple command-line tool for sharing terminal over the web
+webpage: https://tsl0922.github.io/ttyd
+version: 1.7.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/ttyd-1.7.7-android-36-arm64-v8a.release.tar.xz
+bin-sha: 94da0d816a59ad91997aad30bfe3c41caf56c75a9c4966107e06a124103fd024

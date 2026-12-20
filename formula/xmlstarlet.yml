@@ -1,0 +1,5 @@
+summary: A set of command line tools to transform, query, validate, and edit XML documents and files
+webpage: https://xmlstarlet.github.io/
+version: 1.7.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.2/xmlstarlet-1.7.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 79aa5d1d9cfefc3b429c49a46662a99e4533f199f224222cc634838a9428c908

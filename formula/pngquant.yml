@@ -1,0 +1,5 @@
+summary: PNG image optimizing utility
+webpage: https://pngquant.org
+version: 3.0.3.crate
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/pngquant-3.0.3.crate-android-36-arm64-v8a.release.tar.xz
+bin-sha: ca574e9bd0bb947f99bab5698c5b472cc8ab9869747f346899b753f917c180db

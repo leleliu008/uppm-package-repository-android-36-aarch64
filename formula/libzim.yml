@@ -1,0 +1,5 @@
+summary: Reference implementation of the ZIM specification
+webpage: https://github.com/openzim/libzim
+version: 9.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libzim-9.8.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: 5ddb64d6c8a5a4c1d3c5e03f915bc3cb8042d943cc94e3a12ffe537b1efbbcee

@@ -1,0 +1,5 @@
+summary: SPIRV Headers
+webpage: https://github.com/KhronosGroup/SPIRV-Headers
+version: 1.4.363.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/spirv-headers-1.4.363.0-android-aarch64.release.tar.xz
+bin-sha: db1400329660799d5f0581e0fbf3c2f05313e8c430dd4d84997a80ec309e52be

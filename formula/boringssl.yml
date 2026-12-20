@@ -1,0 +1,5 @@
+summary: A fork of OpenSSL that is designed to meet the needs of Google
+webpage: https://boringssl.googlesource.com/boringssl/
+version: 0.20261208.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/boringssl-0.20261208.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 876a970a0e0a8ab441add4f9667930660c8335657a6935291d1e1efe225c2d7e

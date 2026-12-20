@@ -1,0 +1,5 @@
+summary: A set of tools for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format)
+webpage: http://libsndfile.github.io/libsndfile/
+version: 1.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/sndfile-1.2.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: 09f0b7d20b18e38ffebf3b65150c1568ac441596247917ca9423a5e9d2f0f503

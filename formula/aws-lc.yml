@@ -1,0 +1,5 @@
+summary: General-purpose cryptographic library
+webpage: https://github.com/aws/aws-lc
+version: 5.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/aws-lc-5.18.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: a60f85dc46ca593a350032bc0fac5f8510f443443fe7de45622ad6e98ee5c249

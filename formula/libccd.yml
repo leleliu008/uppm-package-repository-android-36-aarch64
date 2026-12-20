@@ -1,0 +1,5 @@
+summary: Collision detection between two convex shapes
+webpage: https://github.com/danfis/libccd
+version: 2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libccd-2.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: a687b2fb294c78f95222ea2aa8046b9831003cb6fc22da08ed83eaae0a596653

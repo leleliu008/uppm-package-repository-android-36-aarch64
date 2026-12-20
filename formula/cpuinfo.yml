@@ -1,0 +1,5 @@
+summary: CPU INFOrmation library
+webpage: https://github.com/pytorch/cpuinfo
+version: 2026.12.19
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/cpuinfo-2026.12.19-android-36-arm64-v8a.release.tar.xz
+bin-sha: c9ceecca6831e4dc45b66c6e62def6849d8b776e8d886bfa0e4c7c8daf0bc8fa

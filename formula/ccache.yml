@@ -1,0 +1,5 @@
+summary: A compiler wrapper to speed up recompilation by caching previous compilations and detecting when the same compilation is being done again
+webpage: https://ccache.dev
+version: 4.14.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/ccache-4.14.4-android-36-arm64-v8a.release.tar.xz
+bin-sha: 5ff3a71920683150dd4326adb8492aee097b3e1b1ec290aeec0e8193cd711458

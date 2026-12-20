@@ -1,0 +1,5 @@
+summary: JSON for modern C++
+webpage: https://github.com/nlohmann/json
+version: 3.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/nlohmann-json-3.12.0-android-aarch64.release.tar.xz
+bin-sha: 6201fad896881a6439511290b662effc800a8b06f86c38f7defd7c6968040ac6

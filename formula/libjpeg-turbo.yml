@@ -1,0 +1,5 @@
+summary: A high-performance JPEG image codec that uses SIMD instructions (MMX, SSE2, AVX2, Neon, AltiVec) to accelerate baseline JPEG compression and decompression
+webpage: https://www.libjpeg-turbo.org/
+version: 3.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libjpeg-turbo-3.2.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: c63202dc2c5575e81c8d7031548dd95cce3fd426c0a57df3d4a39ed201120195

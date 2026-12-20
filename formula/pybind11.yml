@@ -1,0 +1,5 @@
+summary: Seamless operability between C++11 and Python
+webpage: https://github.com/pybind/pybind11
+version: 3.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/pybind11-3.1.0-android-aarch64.release.tar.xz
+bin-sha: 2ceaa48be4db7370d627c71fcefb1da00a214e85f2b60b967881176e110080a3

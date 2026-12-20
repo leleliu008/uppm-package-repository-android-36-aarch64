@@ -1,0 +1,5 @@
+summary: Automatic configure script builder
+webpage: https://www.gnu.org/software/autoconf
+version: 2.73
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/autoconf-2.73-android-aarch64.release.tar.xz
+bin-sha: b1136a7437db769da8ad4b744b5e08f9512600bc5976f24c50edcb23dd1a6584

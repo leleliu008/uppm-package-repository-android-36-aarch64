@@ -1,0 +1,5 @@
+summary: A portable and efficient C library for determining the call-chain of a program
+webpage: https://www.nongnu.org/libunwind
+version: 1.8.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libunwind-1.8.3-android-36-arm64-v8a.release.tar.xz
+bin-sha: fd574b68bd7813c096268bae2d691c849559f6c119a078d15b1eaecdb4f8b6dd

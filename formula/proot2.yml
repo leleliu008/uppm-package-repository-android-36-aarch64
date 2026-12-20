@@ -1,0 +1,5 @@
+summary: A user-space implementation of chroot, mount --bind, and binfmt_misc
+webpage: https://proot-me.github.io
+version: 5.1.107.105
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/proot2-5.1.107.105-android-36-arm64-v8a.release.tar.xz
+bin-sha: cf2a77a29148077798aabeee4d332300367e9ae551b0f58b469baaabc42261fc

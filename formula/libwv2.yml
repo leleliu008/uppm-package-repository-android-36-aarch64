@@ -1,0 +1,5 @@
+summary: Programs for accessing Microsoft Word documents
+webpage: https://wvware.sourceforge.net/
+version: 0.4.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libwv2-0.4.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: 224014f0c55c14b93a0d251015e57cb48ae8d42288eec98e756793f60e6fe44d

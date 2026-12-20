@@ -1,0 +1,5 @@
+summary: A command-line tool for manipulating double-array trie data
+webpage: https://linux.thai.net/~thep/datrie/datrie.html
+version: 0.2.14
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/trietool-0.2.14-android-36-arm64-v8a.release.tar.xz
+bin-sha: 8c5e49b3ffca6c2f813f77a7d1437dac48a5730fa95b2cb2bcfe9d5aac3dbeca

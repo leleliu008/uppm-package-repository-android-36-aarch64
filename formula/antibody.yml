@@ -1,0 +1,5 @@
+summary: Shell plugin manager
+webpage: https://getantibody.github.io/
+version: 6.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/antibody-6.1.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: bbd2676dd8519912fb9a46c193723f603f250db545dbe9735816d067772f6127

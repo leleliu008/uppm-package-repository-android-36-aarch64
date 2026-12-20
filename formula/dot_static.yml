@@ -1,0 +1,5 @@
+summary: A command-line tool for drawing graphs
+webpage: https://www.graphviz.org/
+version: 16.1.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/dot_static-16.1.2-android-aarch64.release.tar.xz
+bin-sha: a25f20d6b5cf37e9459fcafd2415823c261e2b09b0fb29885a6020f2ecc2b16a

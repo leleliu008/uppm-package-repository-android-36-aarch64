@@ -1,0 +1,5 @@
+summary: Go git service
+webpage: https://gogs.io
+version: 0.14.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/gogs-0.14.4-android-36-arm64-v8a.release.tar.xz
+bin-sha: 9d785213c09cb1d0e98e1f82af149aa7c6cbb3ff02f89494b7d1fba0f6ce3d5b

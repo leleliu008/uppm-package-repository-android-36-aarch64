@@ -1,0 +1,5 @@
+summary: Copies files into or out of a cpio or tar archive
+webpage: https://www.gnu.org/software/cpio
+version: 2.15
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/cpio-2.15-android-36-arm64-v8a.release.tar.xz
+bin-sha: bdbc7fdce77f6b6e21220d601162bec10ac942ec836357e47649786a18d6b6a7

@@ -1,0 +1,5 @@
+summary: A command-line tool for producing a Matrix-style animation
+webpage: https://github.com/abishekvashok/cmatrix
+version: 2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/cmatrix-2.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 324afe836d08f6b8f61ed49ba4ac5655189d3fc212891e47ded0cd3c50db2d62

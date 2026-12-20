@@ -1,0 +1,5 @@
+summary: An easy-to-use, high-performance audio library for Android
+webpage: https://github.com/google/oboe
+version: 1.11.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/oboe-1.11.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: fe6af8f5920100103ea584cd31789cfdc7c65ecc67f12bdbcb62bd7dd56bd39f

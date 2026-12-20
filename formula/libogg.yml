@@ -1,0 +1,5 @@
+summary: Ogg Bitstream Library
+webpage: https://www.xiph.org/ogg/
+version: 1.3.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libogg-1.3.6-android-36-arm64-v8a.release.tar.xz
+bin-sha: dbb2fdb77d042a99eecf1467f7ce694954d122d87eac50e2689a60ffad9118ec

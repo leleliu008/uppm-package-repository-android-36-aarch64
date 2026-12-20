@@ -1,0 +1,5 @@
+summary: Lightweight PDF and XPS viewer
+webpage: https://mupdf.com/
+version: 1.28.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/mupdf-1.28.7-android-36-arm64-v8a.release.tar.xz
+bin-sha: 57990e0b473af6f6026639b21bf92d239d91ac770a35328433106165ed297863

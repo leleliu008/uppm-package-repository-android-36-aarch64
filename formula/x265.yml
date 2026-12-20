@@ -1,0 +1,5 @@
+summary: An open-source H.265/HEVC encoder
+webpage: http://x265.org/
+version: 4.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/x265-4.4-android-36-arm64-v8a.release.tar.xz
+bin-sha: 89b4102503a5c7dd07e1a6fa101bdf2f937f530bd41dcac8540c22fce1339846

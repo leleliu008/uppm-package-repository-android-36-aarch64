@@ -1,0 +1,5 @@
+summary: Cargo subcommand to provide options for testing and continuous integration
+webpage: https://github.com/taiki-e/cargo-hack
+version: 0.6.48
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/cargo-hack-0.6.48-android-36-arm64-v8a.release.tar.xz
+bin-sha: 4704fc0c3061ffbc0fb58a2d2d26d6562b97e400659a2db27d29ac0a587e09bc

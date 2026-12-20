@@ -1,0 +1,5 @@
+summary: Static reflection for enums (to string, from string, iteration) for modern C++
+webpage: https://github.com/Neargye/magic_enum
+version: 0.10.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/magic_enum-0.10.0-android-aarch64.release.tar.xz
+bin-sha: e46612eecacfcc1f558d084a08a7970f2db6bfb2e4f5024dd61d814aa23e9fbe

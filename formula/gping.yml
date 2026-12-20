@@ -1,0 +1,5 @@
+summary: Ping, but with a graph
+webpage: https://github.com/orf/gping
+version: 1.21.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/gping-1.21.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: dd406b6d974020e4793379c5cd3151bc9af6e9072d834951a1b98fd2555a3843

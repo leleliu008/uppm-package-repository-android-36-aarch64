@@ -1,0 +1,5 @@
+summary: Library and utilities for processing GIFs
+webpage: https://giflib.sourceforge.net/
+version: 6.1.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/giflib-6.1.3-android-36-arm64-v8a.release.tar.xz
+bin-sha: 4a6470238c3eb27eb9bd20c4306de63291bfd984ba2d674279be609f0f1d8336

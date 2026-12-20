@@ -1,0 +1,5 @@
+summary: A lightweight RPC library for C/C++ based on XML and HTTP
+webpage: https://xmlrpc-c.sourceforge.io/
+version: 1.64.04
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libxmlrpc-c-1.64.04-android-36-arm64-v8a.release.tar.xz
+bin-sha: cc62a802048562fd3081db6ef23c7b47312b383d20b5f4aa1fc2f4b2be18e9a0

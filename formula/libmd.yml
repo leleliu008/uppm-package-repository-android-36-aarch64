@@ -1,0 +1,5 @@
+summary: library provides message digest functions found on BSD systems
+webpage: https://www.hadrons.org/software/libmd
+version: 1.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libmd-1.3.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: ca2ebfa195e28798a0dc1bc0085672b83cc288cf62418b519da2d968e8c29292

@@ -1,0 +1,5 @@
+summary: HTTP and WebDAV client library with a C interface
+webpage: https://notroj.github.io/neon/
+version: 0.37.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libneon-0.37.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 1f9150a942ae22411e5c3c615b05c7d4242004f78411e9493bb6b88f83b6b884

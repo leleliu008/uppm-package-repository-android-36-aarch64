@@ -1,0 +1,5 @@
+summary: A VIM-inspired file manager for the console
+webpage: https://ranger.github.io/
+version: 1.9.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/ranger-1.9.4-android-aarch64.release.tar.xz
+bin-sha: 875e6c04f123f7461b76d68348b462856effdd7aec4ccbddc91b494cad792853

@@ -1,0 +1,5 @@
+summary: TUI for Mastodon with vim inspired keys
+webpage: https://tut.anv.nu
+version: 2.0.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/tut-2.0.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: ca3450493f423cb9797434a9457df82b560492d3fad0ec5c619cba6f22fe9fb7

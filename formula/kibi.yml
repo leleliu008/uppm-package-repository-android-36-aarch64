@@ -1,0 +1,5 @@
+summary: A tiny text editor written in Rust
+webpage: https://github.com/ilai-deutel/kibi
+version: 0.3.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/kibi-0.3.3-android-36-arm64-v8a.release.tar.xz
+bin-sha: 655645b4a3c754a30ebd76a5eeeef5febc8a99afaf99f3cffe0cebd29cb1f484

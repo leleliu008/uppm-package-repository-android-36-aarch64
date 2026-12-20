@@ -1,0 +1,5 @@
+summary: Open source programming language to build simple/reliable/efficient software
+webpage: https://go.dev/
+version: 1.27.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/golang-1.27.5-android-36-arm64-v8a.release.tar.xz
+bin-sha: 20542dd57855db33d698a5b5b9e68a8cf3e1a163bc1c93ac9f90ff8e29c86326
