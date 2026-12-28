@@ -1,5 +1,5 @@
 summary: A popular data compression program developed by GNU
 webpage: https://www.gnu.org/software/gzip
 version: 1.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/gzip-1.15-android-36-arm64-v8a.release.tar.xz
-bin-sha: 06b462906d7c537f1b1aa5fb56308156e90f016bfe842ebcc0ee810fc9a4f2ea
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/gzip-1.15-android-36-arm64-v8a.release.tar.xz
+bin-sha: ce5e34d8b64ecd8953375486929e527f8ee2757d04297c649cdd33a6236e008a

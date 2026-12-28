@@ -1,5 +1,5 @@
 summary: DCE compatible Universally Unique Identifier library
 webpage: https://mirrors.edge.kernel.org/
 version: 2.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libblkid-2.40.2-android-36-arm64-v8a.release.tar.xz
-bin-sha: 82228d7ee388abd45ad10cb57a9b904844ad53abb29356cbe6de50e383679078
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/libblkid-2.40.2-android-36-arm64-v8a.release.tar.xz
+bin-sha: d5d757ba4cf6d4addc6a146c78f69751617f856fcdb2c79f3b65bb09a94f43ac

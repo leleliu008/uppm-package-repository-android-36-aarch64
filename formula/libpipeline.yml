@@ -1,5 +1,5 @@
 summary: Library for manipulating pipelines of subprocesses in a flexible and convenient way
 webpage: http://libpipeline.nongnu.org
 version: 1.5.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libpipeline-1.5.8-android-36-arm64-v8a.release.tar.xz
-bin-sha: 86e118a6f10be72d2d584aaace935aa5cfe886419dcc23bb6381a98be40628a1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/libpipeline-1.5.8-android-36-arm64-v8a.release.tar.xz
+bin-sha: 48ce70e5e8306eb815d1a6e26deffc6fc8344c06d8396bf0af5292c3bef3053a

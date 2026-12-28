@@ -1,5 +1,5 @@
 summary: A collection of portable C++ source libraries
 webpage: https://www.boost.org
 version: nodocs
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/boost-nodocs-android-36-arm64-v8a.release.tar.xz
-bin-sha: 2eb16de30d6221be6e2102746fc11a34006de21bc72b64d7e50123bf3ca67886
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/boost-nodocs-android-36-arm64-v8a.release.tar.xz
+bin-sha: a1f91d705914d6c10965808e2680cc8d502d8c6a5863532af5f2005e94243a2b

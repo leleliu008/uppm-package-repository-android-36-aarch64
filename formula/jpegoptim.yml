@@ -1,5 +1,5 @@
 summary: Utility to optimize JPEG files
 webpage: https://github.com/tjko/jpegoptim
 version: 1.5.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/jpegoptim-1.5.7-android-36-arm64-v8a.release.tar.xz
-bin-sha: 49befd00fc94b929ebadbd0eb583d20613e4907fd5a23bcd5b7173d2f6f02d92
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/jpegoptim-1.5.7-android-36-arm64-v8a.release.tar.xz
+bin-sha: 8794e39f54ca77a77f13c91f1116b448aa59c1054e5d83be0c543cee28fccb49

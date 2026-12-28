@@ -1,5 +1,5 @@
 summary: Run your GitHub Actions locally
 webpage: https://github.com/nektos/act
 version: 0.2.99
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/act-0.2.99-android-36-arm64-v8a.release.tar.xz
-bin-sha: 9802228020dcc5978c65fdd0b9f4a11b162a3ccb51906d7defe723f0023618ae
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/act-0.2.99-android-36-arm64-v8a.release.tar.xz
+bin-sha: 18bc2a4167ac86ae5ecac3b7705bbab697c31241a7bc921041d0b322bec4538e

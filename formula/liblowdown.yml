@@ -1,5 +1,5 @@
 summary: Simple markdown translator
 webpage: https://kristaps.bsd.lv/lowdown/
 version: 3.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/liblowdown-3.2.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: b0cdad9bef6797f4233ee942b54797479cba26ef6d8b0f7ca5b65a8bc3640f9f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/liblowdown-3.2.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 48a2d4dd15dc19cb5a5550e45521eedb5f9be0f8f63ce7188c5f19df16c9e3de

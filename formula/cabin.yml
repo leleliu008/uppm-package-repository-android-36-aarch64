@@ -1,5 +1,5 @@
 summary: A package manager to build C/C++ packages with a Cargo-style workflow
 webpage: https://cabinpkg.com
 version: 0.18.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/cabin-0.18.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: 77c7c6b97ca65717f8dc4a4375972ea5280d584706727908280d4397ea7f0c2d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/cabin-0.18.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: 90ceac8ee575984fc9fc4d60feda89a2dd8173bd8ba2c171632cb8a499b5ef46

@@ -1,5 +1,5 @@
 summary: Optimized MPEG Audio Layer 2 (MP2) encoder
 webpage: https://www.twolame.org/
 version: 0.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libtwolame-0.4.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: 23352b944daefb75e9844705e13ce081ca1a6a58ea59ac87e00139adb6e14f88
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/libtwolame-0.4.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: dc380bffb959db0dee954c62cc2b8940991ca97d427b7d5954c88cf33cc21377

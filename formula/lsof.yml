@@ -1,5 +1,5 @@
 summary: A command-line tool to list open files
 webpage: https://people.freebsd.org/~abe
 version: 4.99.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/lsof-4.99.7-android-36-arm64-v8a.release.tar.xz
-bin-sha: 4c2b7e30863b527db00f0f897ef41890851006da45f20a6ebf59013d36cb6f2e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/lsof-4.99.7-android-36-arm64-v8a.release.tar.xz
+bin-sha: c9d2d958d97e73b5949c2603d6204e08f5c21573a2892595c1d3ecc68f70c609

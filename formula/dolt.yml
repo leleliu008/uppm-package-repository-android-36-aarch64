@@ -1,5 +1,5 @@
 summary: Git for Data
 webpage: https://github.com/dolthub/dolt
-version: 2.8.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/dolt-2.8.5-android-36-arm64-v8a.release.tar.xz
-bin-sha: faff197529d887c2bb19d6e16cdc210fc2567a828380eae1dc5f80d071411b3f
+version: 2.8.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/dolt-2.8.6-android-36-arm64-v8a.release.tar.xz
+bin-sha: 903408e6f81c747b0e7ca87b746ec42636316ff52fbc53c544e57d26147b30f9

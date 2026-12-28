@@ -1,5 +1,5 @@
 summary: Universal Command-Line Interface for Alibaba Cloud
 webpage: https://github.com/aliyun/aliyun-cli
-version: 3.6.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/aliyun-cli-3.6.8-android-36-arm64-v8a.release.tar.xz
-bin-sha: 739c6460d02d966b7138cd7938fc656f16fb89c212c651e7e05841a7841e7831
+version: 3.7.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/aliyun-cli-3.7.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 0377004516b1ac1a38766aa456d891125bb22c87d7ac5ca2cf65f31df8a83077

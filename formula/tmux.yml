@@ -1,5 +1,5 @@
 summary: Terminal multiplexer
 webpage: https://tmux.github.io
 version: 3.8a
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/tmux-3.8a-android-36-arm64-v8a.release.tar.xz
-bin-sha: 751b80bda0ad0228b1641495674160f2ecd8caa2266c22e681787c3943d85971
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/tmux-3.8a-android-36-arm64-v8a.release.tar.xz
+bin-sha: c7749333f6aff964003c36474347b4fe4f22e66743b26a737c1248b55cab1604

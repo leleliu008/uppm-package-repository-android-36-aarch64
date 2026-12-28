@@ -1,5 +1,5 @@
 summary: Powerful, lightweight programming language
 webpage: https://www.lua.org/
 version: 5.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/lua-5.5.1-android-36-arm64-v8a.release.tar.xz
-bin-sha: 995f9a817d65bf7e1fab7e5e6b80937dde09f65d5b2f177c78f438cda3e68935
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/lua-5.5.1-android-36-arm64-v8a.release.tar.xz
+bin-sha: 8264b1e87e6608d22c28db4b87f15e35681ff6e7c0b0b14fa9722b9b86da5945

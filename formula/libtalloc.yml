@@ -1,5 +1,5 @@
 summary: Hierarchical, reference-counted memory pool with destructors
 webpage: https://talloc.samba.org/
 version: 2.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.20.1/libtalloc-2.6.0-android-36-arm64-v8a.release.tar.xz
-bin-sha: ed616e544b0cc3aae55a01e8e6ef83c1a1ea8ab674afdf6e6a32afbfe1fbded5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-36-aarch64/releases/download/2026.12.28.1/libtalloc-2.6.0-android-36-arm64-v8a.release.tar.xz
+bin-sha: f7fc215b052fded37b4874b1e50fe44f8e97471a494e42f83abbf7bb19653003
